@@ -10,7 +10,8 @@ import org.springframework.web.bind.annotation.*;
 import java.util.Date;
 import java.util.List;
 
-@RestController("api/transaction")
+@RequestMapping("api/transaction")
+@RestController
 public class TransactionController
 {
     @Autowired
