@@ -1,4 +1,4 @@
-package com.migros.transaction_app.utility;
+package com.atbank.transaction_test.utility;
 
 import java.util.List;
 
@@ -8,7 +8,7 @@ public final class Util
 
     private Util() {}
 
-    // kaynak: Ahmet Bütün
+    // kaynak: Ahmet Butun
     public static boolean isValidTCKN(String TCKN) {
         if (null != TCKN && TCKN.matches("^([1-9]{1}[0-9]{10})$")) {
             return isValidTCKN(Long.valueOf(TCKN));
