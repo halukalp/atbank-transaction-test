@@ -1,7 +1,7 @@
 package com.atbank.transaction_test.model.service;
 
 import com.atbank.transaction_test.model.entity.Transaction;
-import com.migros.transaction_app.utility.Util;
+import com.atbank.transaction_test.utility.Util;
 import org.springframework.dao.OptimisticLockingFailureException;
 import org.springframework.stereotype.Service;
 
