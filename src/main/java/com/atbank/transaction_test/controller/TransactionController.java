@@ -31,8 +31,6 @@ public class TransactionController
     @PostMapping
     public ResponseEntity<Transaction> save(@RequestBody Transaction transaction)
     {
-        transaction.setTransactionTime(new Date());
-
         Transaction savedTransaction = transactionService.insert(transaction);
 
         return new ResponseEntity<>(savedTransaction, HttpStatus.CREATED);

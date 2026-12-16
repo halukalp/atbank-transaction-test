@@ -6,7 +6,7 @@ import javax.persistence.*;
 import java.util.Date;
 
 @Data
-@SequenceGenerator(name = "TRANSACTIONS_SEQUENCE", sequenceName = "MIGROS_TRANSACTIONS_SEQ", initialValue = 1, allocationSize = 1)
+@SequenceGenerator(name = "TRANSACTIONS_SEQUENCE", sequenceName = "TEST_TRANSACTIONS_SEQ", initialValue = 1, allocationSize = 1)
 @Table(name = "TRANSACTIONS")
 @Entity
 public class Transaction implements Comparable<Transaction>
@@ -23,7 +23,7 @@ public class Transaction implements Comparable<Transaction>
     private Integer userId;
 
     @Column(name = "TRANSACTION_TIME")
-    private Date transactionTime;
+    private Date transactionTime = new Date();
 
     @Override
     public int compareTo(Transaction transaction)
